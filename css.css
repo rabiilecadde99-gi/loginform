@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap:wrap;
+    align-items: center;
+    background-color: rgba(255,255,255,0.05);
+    width: 100%;
+    border-bottom: 2px solid white;
+    padding: 30px 60px;
+
+}
+.logo{
+    color: white;
+    margin-right: auto;
+}
+.navlinks{
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    font-size: 20px;
+    margin: auto;
+}
+.navlinks li a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+.btns{
+    display: flex;
+    gap: 1.2rem;
+}
+.btn{
+    background-color: blue;
+    color: white;
+    font-size: 18px;
+    border: 1px solid white;
+    padding: 10px 15px;
+    border-radius: 5%;
+}
+.navlinks li a:hover{
+    background-color: red;
+    
+}
+.hero img{
+    width: 100%;
+    height: 50vh;
+    object-fit: cover;
+}
+.card{
+    background-color: rgba(255,255,255,0.05);
+    width: 80%;
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    text-align: center;
+    border-left: 3px solid white;
+    border-right: 3px solid white;
+    border-radius: 10px;
+
+}
+.card img{
+    width: 100px;
+    height: 100px;
+    border: 2px solid white;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+}
+.cardit{
+    background-color: rgba(255,255,255,0.05);
+    width: 80%;
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    border-left: 3px solid white;
+    border-right: 3px solid white;
+    border-radius: 10px;
+
+}
+.cardit img{
+    width: 100px;
+    height: 100px;
+    border: 2px solid white;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
